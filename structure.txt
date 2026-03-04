@@ -1,0 +1,28 @@
+resume_analyzer/
+│
+├── app.py
+├── config.py
+│
+├── data/
+│   ├── skills_list.csv
+│   ├── sample_resumes/
+│   └── job_descriptions/
+│
+├── models/
+│   ├── vectorizer.pkl
+│   ├── classifier_model.pkl
+│
+├── src/
+│   ├── resume_parser.py
+│   ├── text_preprocessing.py
+│   ├── skill_extractor.py
+│   ├── similarity_score.py
+│   ├── role_prediction.py
+│   └── scoring_system.py
+│
+├── utils/
+│   ├── file_handler.py
+│   └── helper_functions.py
+│
+├── requirements.txt
+└── README.md
